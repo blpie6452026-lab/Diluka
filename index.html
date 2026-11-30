@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08051b">
+<title>Diluka's Secret Birthday Universe ✨</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#08051b;color:#fff;font-family:system-ui,Segoe UI,sans-serif;overflow-x:hidden}
+:root{--pink:#ff73c6;--violet:#9b7bff;--gold:#ffe29a;--cyan:#8ff7f0}
+#space{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 50% 30%,#35206a 0%,#171039 42%,#08051b 100%)}
+#stars,.layer{position:absolute;inset:0;overflow:hidden}.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;animation:twinkle 2s infinite alternate;box-shadow:0 0 8px #fff}
+@keyframes twinkle{to{opacity:.12;transform:scale(.4)}}.shoot{position:absolute;width:130px;height:2px;background:linear-gradient(90deg,#fff0,#fff,#fff0);transform:rotate(-35deg);animation:shoot 1.2s linear forwards;filter:drop-shadow(0 0 6px white)}
+@keyframes shoot{from{transform:translate(0,0) rotate(-35deg);opacity:1}to{transform:translate(-500px,350px) rotate(-35deg);opacity:0}}
+main{position:relative;z-index:1}.screen{min-height:100svh;display:grid;place-items:center;padding:35px 18px;text-align:center}.glass{width:min(780px,100%);padding:clamp(25px,6vw,60px);border:1px solid #ffffff25;border-radius:32px;background:linear-gradient(145deg,#ffffff15,#ffffff06);backdrop-filter:blur(18px);box-shadow:0 25px 100px #0008,0 0 50px #9b7bff13;position:relative;overflow:hidden}.glass:before{content:"";position:absolute;inset:-2px;background:linear-gradient(110deg,transparent 25%,#ffffff12 45%,transparent 65%);transform:translateX(-100%);animation:sheen 6s infinite}.glass>*{position:relative}
+@keyframes sheen{50%,100%{transform:translateX(100%)}}
+.kicker{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:#d8caff;font-weight:800}
+h1{font-size:clamp(3.1rem,11vw,7rem);line-height:.95;margin:20px 0;background:linear-gradient(100deg,#fff,#ffc1e3,#bdb0ff,#fff0ad);background-size:250%;color:transparent;background-clip:text;-webkit-background-clip:text;animation:glowtext 5s linear infinite}
+@keyframes glowtext{to{background-position:250%}}
+h2{font-size:clamp(2rem,6vw,3.6rem);margin:8px 0 18px}.sub{color:#e5ddff;line-height:1.75;font-size:1.08rem;max-width:580px;margin:12px auto 25px}
+button{border:0;border-radius:100px;padding:15px 25px;font-weight:850;font-size:1rem;color:#21123e;background:linear-gradient(100deg,var(--gold),#ff9dcc);box-shadow:0 8px 32px #ff84c555;cursor:pointer;transition:.25s;position:relative;z-index:3}
+button:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 12px 42px #ff84c588}button:active{transform:scale(.97)}
+.small{font-size:.82rem;color:#bdb1e8;margin-top:15px}.hide{display:none!important}
+#portal{font-size:5rem;display:block;margin:25px auto;filter:drop-shadow(0 0 25px #ff8acb);animation:float 2.3s ease-in-out infinite;cursor:pointer}
+@keyframes float{50%{transform:translateY(-15px) rotate(4deg)}}
+.giftbox{font-size:clamp(6rem,18vw,10rem);display:block;margin:18px auto;cursor:pointer;filter:drop-shadow(0 0 30px #a27cff);animation:giftPulse 1.8s infinite}
+@keyframes giftPulse{50%{transform:scale(1.08) rotate(-3deg);filter:drop-shadow(0 0 45px #ff78c8)}}
+#reveal{animation:reveal .9s cubic-bezier(.2,.8,.2,1) both}@keyframes reveal{from{opacity:0;transform:scale(.75) translateY(30px);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
+.cake{font-size:clamp(6rem,20vw,10rem);margin:5px 0;filter:drop-shadow(0 0 28px #ff9acb);animation:float 2.2s infinite}
+.wish{font-size:clamp(1.08rem,3vw,1.3rem);color:#f0eaff;line-height:1.8;max-width:600px;margin:15px auto 28px}
+.pill{display:inline-block;border:1px solid #ffffff33;border-radius:99px;padding:8px 14px;color:#e9ddff;font-size:.8rem;margin:5px}
+#confetti,#fireworks{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+#cursorGlow{position:fixed;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,#9c77ff20,transparent 70%);pointer-events:none;z-index:0;transform:translate(-50%,-50%)}
+footer{position:relative;z-index:1;text-align:center;padding:20px;color:#9485bc;font-size:.8rem}
+@media(prefers-reduced-motion:reduce){*,*:before{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style></head>
+<body>
+<div id="space"><div id="stars"></div></div><div id="cursorGlow"></div>
+<main>
+<section class="screen" id="welcome"><div class="glass">
+<div class="kicker">✦ A secret transmission ✦</div>
+<h1>Hey, Diluka!</h1>
+<p class="sub">The universe has a little message for you.<br>Ready to unlock something magical?</p>
+<button id="begin">ENTER THE SURPRISE ✨</button>
+<div class="small">Best experienced with sound on · Made just for you</div>
+</div></section>
+<section class="screen" id="portalScreen"><div class="glass">
+<div class="kicker">A tiny journey through the stars</div><h2>Follow the light…</h2>
+<p class="sub">A little magic is hiding behind this portal. Tap it to continue.</p>
+<div id="portal" role="button" tabindex="0" aria-label="Open portal">🪄</div>
+<button id="openPortal">OPEN THE PORTAL</button>
+</div></section>
+<section class="screen" id="giftScreen"><div class="glass">
+<div class="kicker">Your surprise is almost here</div><h2>One gift. Just for you.</h2>
+<p class="sub">No peeking… well, actually, go ahead. Tap the gift!</p>
+<div class="giftbox" id="gift" role="button" tabindex="0" aria-label="Open birthday gift">🎁</div>
+<button id="unwrap">UNWRAP YOUR GIFT 🎀</button>
+<div class="small">Warning: contains an unreasonable amount of birthday happiness.</div>
+</div></section>
+<section class="screen hide" id="reveal"><div class="glass">
+<div class="kicker">✦ The big reveal ✦</div><div class="cake">🎂</div>
+<h1 style="font-size:clamp(2.7rem,9vw,5.5rem)">HAPPY BIRTHDAY<br>DILUKA!</h1>
+<p class="wish">May your day be packed with laughter, amazing surprises, unforgettable memories and people who make you happy. Here's to new adventures, big dreams and a brilliant year ahead. Keep being awesome! 💜</p>
+<div><span class="pill">✨ Legendary day</span><span class="pill">🎈 Maximum happiness</span><span class="pill">💜 All the best</span></div>
+<p class="sub">Your birthday mission: make a wish and enjoy every second!</p>
+<button id="fireworkBtn">LAUNCH THE CELEBRATION 🎆</button>
+<div class="small">Made with a little code and a lot of birthday magic.</div>
+</div></section>
+</main>
+<footer>✦ A special little universe for Diluka ✦</footer>
+<canvas id="confetti"></canvas><canvas id="fireworks"></canvas>
+<script>
+const $=id=>document.getElementById(id);
+for(let i=0;i<145;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';s.style.opacity=.2+Math.random()*.8;$('stars').appendChild(s)}
+function shooting(){let s=document.createElement('i');s.className='shoot';s.style.left=(45+Math.random()*60)+'%';s.style.top=(Math.random()*55)+'%';$('space').appendChild(s);setTimeout(()=>s.remove(),1300)}setInterval(shooting,2300);
+document.addEventListener('pointermove',e=>{$('cursorGlow').style.left=e.clientX+'px';$('cursorGlow').style.top=e.clientY+'px'});
+function go(id){$(id).scrollIntoView({behavior:'smooth'})}
+$('begin').onclick=()=>{go('portalScreen');sparkleBurst(65)};
+$('openPortal').onclick=$('portal').onclick=()=>{go('giftScreen');sparkleBurst(90)};
+$('portal').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('openPortal').click()}};
+function reveal(){if(!$('reveal').classList.contains('hide'))return;$('reveal').classList.remove('hide');go('reveal');sparkleBurst(240);playNotes()}
+$('unwrap').onclick=$('gift').onclick=reveal;
+$('gift').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();reveal()}};
+const cc=$('confetti'),cx=cc.getContext('2d');let pieces=[],craf;
+function size(c,ctx){c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}size(cc,cx);
+const palette=['#ff73c6','#9b7bff','#ffe29a','#8ff7f0','#ffffff','#ffad8b'];
+function sparkleBurst(n){for(let i=0;i<n;i++)pieces.push({x:Math.random()*innerWidth,y:-20-Math.random()*innerHeight*.3,vx:(Math.random()-.5)*8,vy:2+Math.random()*7,rot:Math.random()*6,r:3+Math.random()*5,color:palette[Math.random()*palette.length|0],life:150+Math.random()*100});if(!craf)confettiDraw()}
+function confettiDraw(){cx.clearRect(0,0,innerWidth,innerHeight);pieces=pieces.filter(p=>p.life-->0&&p.y<innerHeight+20);for(let p of pieces){p.x+=p.vx;p.y+=p.vy;p.vy+=.035;p.rot+=.12;cx.save();cx.translate(p.x,p.y);cx.rotate(p.rot);cx.fillStyle=p.color;cx.fillRect(-p.r/2,-p.r/2,p.r,p.r*1.8);cx.restore()}if(pieces.length)craf=requestAnimationFrame(confettiDraw);else{craf=null;cx.clearRect(0,0,innerWidth,innerHeight)}}
+const fc=$('fireworks'),fx=fc.getContext('2d');size(fc,fx);let sparks=[],fraf;
+function firework(){let x=innerWidth*(.15+Math.random()*.7),y=innerHeight*(.12+Math.random()*.5),color=palette[Math.random()*palette.length|0];for(let i=0;i<85;i++){let a=Math.PI*2*i/85,v=1+Math.random()*5;sparks.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:55+Math.random()*35,color})}if(!fraf)drawFireworks()}
+function drawFireworks(){fx.clearRect(0,0,innerWidth,innerHeight);sparks=sparks.filter(p=>p.life-->0);for(let p of sparks){p.x+=p.vx;p.y+=p.vy;p.vx*=.985;p.vy=p.vy*.985+.035;fx.globalAlpha=Math.max(0,p.life/80);fx.fillStyle=p.color;fx.beginPath();fx.arc(p.x,p.y,2,0,Math.PI*2);fx.fill()}fx.globalAlpha=1;if(sparks.length)fraf=requestAnimationFrame(drawFireworks);else{fraf=null;fx.clearRect(0,0,innerWidth,innerHeight)}}
+$('fireworkBtn').onclick=()=>{for(let i=0;i<6;i++)setTimeout(firework,i*260);sparkleBurst(180)};
+let audio;
+function playNotes(){try{audio=audio||new(window.AudioContext||window.webkitAudioContext)();if(audio.state==='suspended')audio.resume();let melody=[523,659,784,659,698,784,880,784,659,587,523];melody.forEach((hz,i)=>{let o=audio.createOscillator(),g=audio.createGain(),t=audio.currentTime+i*.19;o.type='sine';o.frequency.value=hz;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.09,t+.025);g.gain.exponentialRampToValueAtTime(.0001,t+.17);o.connect(g);g.connect(audio.destination);o.start(t);o.stop(t+.18)})}catch(e){}}
+addEventListener('resize',()=>{size(cc,cx);size(fc,fx)});
+</script></body></html>
